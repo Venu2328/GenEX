@@ -1,4 +1,4 @@
-# 🧠 GenEX AI
+# 🧠 DeSwap AI
 
 ### Architecturing Autonomous Founder-Driven Corporate Intelligence Systems
 
@@ -8,15 +8,15 @@
 
 Modern AI ecosystems have increasingly become trend-driven products rather than long-term operational systems capable of sustaining real institutions. Most AI startups solve temporary productivity problems, while very few address the deeper structural dependency businesses have on founders, executives, leadership continuity, operational intelligence, and institutional survival.
 
-GenEX AI is being architected around one core question:
+DeSwap AI is being architected around one core question:
 
 > **"What becomes of a company after — or without — its founder?"**
 
 ---
 
-# ⚙️ The GenEX AI Ecosystem
+# ⚙️ The DeSwap AI Ecosystem
 
-GenEX AI is designed as a multi-layered autonomous corporate intelligence framework capable of preserving, operating, and sustaining organizations through adaptive executive intelligence, infrastructure automation, and institutional governance systems.
+DeSwap AI is designed as a multi-layered autonomous corporate intelligence framework capable of preserving, operating, and sustaining organizations through adaptive executive intelligence, infrastructure automation, and institutional governance systems.
 
 ---
 
@@ -72,7 +72,7 @@ This framework acts as a stabilizing institutional intelligence system governing
 
 # 💻 Engineering & Computational Architecture
 
-The GenEX ecosystem involves large-scale exploration across:
+The DeSwap ecosystem involves large-scale exploration across:
 
 * Multi-agent AI systems
 * Autonomous workflow orchestration
@@ -89,7 +89,7 @@ The GenEX ecosystem involves large-scale exploration across:
 
 # 🔬 Research & Exploration Areas
 
-GenEX AI explores intersections between:
+Deswap AI explores intersections between:
 
 * Artificial Intelligence
 * Organizational Psychology
@@ -104,4 +104,4 @@ GenEX AI explores intersections between:
 
 # 🚀 Long-Term Vision
 
-GenEX AI is an exploration into whether companies can evolve beyond founder dependency by architecturing intelligent operational ecosystems capable of preserving institutional continuity, strategic identity, and organizational sustainability through autonomous computational systems.
+DeSwap AI is an exploration into whether companies can evolve beyond founder dependency by architecturing intelligent operational ecosystems capable of preserving institutional continuity, strategic identity, and organizational sustainability through autonomous computational systems.
